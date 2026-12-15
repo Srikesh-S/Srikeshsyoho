@@ -1,0 +1,61 @@
+Rows: 46 -> 38
+
+Missing percentage before cleaning:
+text        2.17
+category    2.17
+
+Exact duplicate rows before cleaning: 5
+
+Category balance after cleaning: {'Billing': 14, 'Technical': 12, 'Account': 12}
+
+Removed rows: 8 (blank/invalid fields and duplicate records)
+
+Baseline (majority class): accuracy=0.38, macro_f1=0.18
+Confusion matrix (labels=['Account', 'Billing', 'Technical']):
+[[0 3 0]
+ [0 3 0]
+ [0 2 0]]
+
+
+TF-IDF + LogisticRegression: accuracy=0.62, macro_f1=0.62
+Confusion matrix (labels=['Account', 'Billing', 'Technical']):
+[[2 1 0]
+ [0 2 1]
+ [0 1 1]]
+
+
+Classification report:
+              precision    recall  f1-score   support
+
+     Account       1.00      0.67      0.80         3
+     Billing       0.50      0.67      0.57         3
+   Technical       0.50      0.50      0.50         2
+
+    accuracy                           0.62         8
+   macro avg       0.67      0.61      0.62         8
+weighted avg       0.69      0.62      0.64         8
+
+
+Three misclassified/uncertain examples:
+
+- Text: 'Please explain the tax amount on my latest bill' | actual=Billing | predicted=Technical | The wording may overlap categories or contain too little category-specific context.
+
+- Text: 'I need to enable two factor authentication' | actual=Account | predicted=Billing | The wording may overlap categories or contain too little category-specific context.
+
+- Text: 'The report download produces a corrupted file' | actual=Technical | predicted=Billing | The wording may overlap categories or contain too little category-specific context.
+
+KMeans cluster vs real category crosstab (clusters have no inherent category names):
+
+category  Account  Billing  Technical
+row_0                                
+0               5       11         11
+1               6        2          0
+2               1        1          1
+
+Cluster comparison:
+
+1. A cluster dominated by one category suggests similar vocabulary, but does not prove labels were learned.
+
+2. Mixed clusters are expected because tickets can share words such as account, app, payment, and update.
+
+3. KMeans is unsupervised: it groups by TF-IDF distance without using the category column.

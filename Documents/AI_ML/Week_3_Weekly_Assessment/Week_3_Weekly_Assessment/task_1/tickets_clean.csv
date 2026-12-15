@@ -1,0 +1,39 @@
+text,category
+My invoice shows an extra charge for the monthly plan,Billing
+I was charged twice for the same subscription,Billing
+Please explain the tax amount on my latest bill,Billing
+The payment failed but money was deducted,Billing
+I need a copy of the receipt for last month,Billing
+How can I update the card used for payments,Billing
+My subscription renewal amount is incorrect,Billing
+The invoice total does not match the quoted price,Billing
+I want a refund for an accidental payment,Billing
+Where can I download my payment history,Billing
+The discount was not applied to my invoice,Billing
+I cannot find the GST details on my bill,Billing
+Please change the billing address on my account,Billing
+My plan was renewed after I cancelled it,Billing
+The application crashes whenever I open reports,Technical
+The dashboard keeps loading and never opens,Technical
+I receive a server error when exporting a file,Technical
+The mobile app freezes after the latest update,Technical
+Notifications are not appearing on my device,Technical
+The website is very slow this morning,Technical
+I get an error when uploading a document,Technical
+The search feature returns a blank page,Technical
+My integration API returns a timeout error,Technical
+The report download produces a corrupted file,Technical
+I cannot connect the app to our company system,Technical
+The page layout breaks on my browser,Technical
+I forgot my password and cannot sign in,Account
+Please help me change the email on my profile,Account
+My account is locked after several login attempts,Account
+I need to enable two factor authentication,Account
+How do I update my phone number,Account
+I cannot log in even with the correct password,Account
+Please deactivate my old user account,Account
+I want to change my profile display name,Account
+The verification code is not reaching my email,Account
+How can I invite a new team member,Account
+I need to reset my account password,Account
+My profile details are showing incorrectly,Account
