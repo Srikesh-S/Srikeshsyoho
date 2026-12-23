@@ -1,0 +1,7 @@
+Task 3 implementation files in the integrated project:
+- tests/test_scenarios.py: 10 end-to-end scenarios
+- tests/test_tools.py: mocked CRM and order unit tests
+- reports/scenario_results_template.md
+- reports/test_report.md
+Run: pytest -s tests/test_scenarios.py -q
+Copy actual results and response times into the report. Record two observed failures and their real fixes.

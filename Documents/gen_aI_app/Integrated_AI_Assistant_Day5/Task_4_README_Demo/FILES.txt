@@ -1,0 +1,5 @@
+Task 4 implementation files in the integrated project:
+- README.md
+- docs/architecture.md
+- docs/demo_script.md
+Follow README.md for GitHub branch, PR review and merge. Replace repository placeholders with your real URL.

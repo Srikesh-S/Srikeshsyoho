@@ -1,0 +1,72 @@
+[
+  {
+    "source": "submission_notes.txt",
+    "chunk": "Company Order, Shipping & Refund Policy (2026)",
+    "chunk_id": 0
+  },
+  {
+    "source": "submission_notes.txt",
+    "chunk": "1. Order Processing & Shipping\n- Standard orders are processed within 1-2 business days.\n- Standard delivery takes 5-7 business days across India.\n- Express delivery takes 1-2 business days and costs Rs. 150 extra.\n- Free shipping is available on all orders above Rs. 999.\n- Tracking details are emailed automatically once the order is dispatched.",
+    "chunk_id": 1
+  },
+  {
+    "source": "submission_notes.txt",
+    "chunk": "2. Order Cancellation\n- Customers can cancel an order within 24 hours of placing it, provided it has not been shipped.\n- Once shipped, orders cannot be cancelled and must follow the return process.",
+    "chunk_id": 2
+  },
+  {
+    "source": "submission_notes.txt",
+    "chunk": "3. Returns & Refunds\n- Returns are accepted within 15 days of delivery for unused items in original packaging.\n- Damaged or defective items are eligible for a free replacement or full refund within 7 days of reporting.\n- Refunds are processed back to the original payment method within 5-7 business days after quality inspection.",
+    "chunk_id": 3
+  },
+  {
+    "source": "submission_notes.txt",
+    "chunk": "4. Customer Support\n- Support Email: support@example.com\n- Support Hours: Monday to Saturday, 9:00 AM to 6:00 PM IST\n- For delayed orders (more than 7 business days past expected delivery), customers are eligible for a 10% discount voucher on their next purchase.",
+    "chunk_id": 4
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Return policy: Customers can return unused items within 30 days.",
+    "chunk_id": 0
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Support hours: Monday to Friday, 9 AM to 6 PM.",
+    "chunk_id": 1
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Warranty: Electronics include a one-year limited warranty.",
+    "chunk_id": 2
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Return policy: Customers can return unused items within 30 days.",
+    "chunk_id": 0
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Support hours: Monday to Friday, 9 AM to 6 PM.",
+    "chunk_id": 1
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Warranty: Electronics include a one-year limited warranty.",
+    "chunk_id": 2
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Return policy: Customers can return unused items within 30 days.",
+    "chunk_id": 0
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Support hours: Monday to Friday, 9 AM to 6 PM.",
+    "chunk_id": 1
+  },
+  {
+    "source": "policy.txt",
+    "chunk": "Warranty: Electronics include a one-year limited warranty.",
+    "chunk_id": 2
+  }
+]

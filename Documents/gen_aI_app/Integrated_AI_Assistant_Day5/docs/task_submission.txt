@@ -1,0 +1,20 @@
+TASK 1 — Email Draft Feature
+- app/main.py: POST /draft-email
+- app/schemas.py: Pydantic request and response schemas
+- app/llm.py: structured draft generation and local fallback
+
+TASK 2 — HTML / React Frontend
+- frontend/index.html
+- frontend/style.css
+- frontend/app.js
+
+TASK 3 — End-to-End Testing
+- tests/test_scenarios.py
+- tests/test_tools.py
+- reports/scenario_results_template.md
+- reports/test_report.md
+
+TASK 4 — README and Demo
+- README.md
+- docs/architecture.md
+- docs/demo_script.md

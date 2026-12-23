@@ -1,0 +1,6 @@
+Task 1 implementation files in the integrated project:
+- app/main.py: POST /draft-email endpoint and session history
+- app/schemas.py: Pydantic request/response validation
+- app/llm.py: structured email draft generation
+- tests/test_api.py: two conversation and tone test
+Run: pytest tests/test_api.py -q

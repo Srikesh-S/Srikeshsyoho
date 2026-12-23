@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrated AI Assistant</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header><h1>Integrated AI Assistant</h1><p>Ask about documents, customer records and orders.</p></header>
+  <section class="toolbar">
+    <label class="upload">Upload document <input id="file" type="file" accept=".txt,.md,.csv"></label>
+    <span id="uploadStatus" aria-live="polite"></span>
+  </section>
+  <section id="messages" class="messages" aria-live="polite">
+    <article class="assistant bubble">Hello! Upload a text document or ask a question. Try: “Show order status for rahul@example.com”.</article>
+  </section>
+  <form id="chatForm" class="composer">
+    <input id="message" placeholder="Type your question..." autocomplete="off" required>
+    <button type="submit">Send</button>
+  </form>
+  <section class="draft-panel">
+    <div class="draft-head"><h2>Email draft</h2><select id="tone"><option value="formal">Formal</option><option value="friendly">Friendly</option></select></div>
+    <button id="draftBtn" type="button">Draft email</button>
+    <p id="draftStatus" class="muted"></p>
+    <label>Subject<input id="subject" placeholder="Email subject"></label>
+    <label>Body<textarea id="body" rows="7" placeholder="Draft email appears here"></textarea></label>
+    <p class="muted">Draft only. This app never sends email.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body></html>

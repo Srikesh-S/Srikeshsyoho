@@ -1,0 +1,22 @@
+Company Order, Shipping & Refund Policy (2026)
+
+1. Order Processing & Shipping
+- Standard orders are processed within 1-2 business days.
+- Standard delivery takes 5-7 business days across India.
+- Express delivery takes 1-2 business days and costs Rs. 150 extra.
+- Free shipping is available on all orders above Rs. 999.
+- Tracking details are emailed automatically once the order is dispatched.
+
+2. Order Cancellation
+- Customers can cancel an order within 24 hours of placing it, provided it has not been shipped.
+- Once shipped, orders cannot be cancelled and must follow the return process.
+
+3. Returns & Refunds
+- Returns are accepted within 15 days of delivery for unused items in original packaging.
+- Damaged or defective items are eligible for a free replacement or full refund within 7 days of reporting.
+- Refunds are processed back to the original payment method within 5-7 business days after quality inspection.
+
+4. Customer Support
+- Support Email: support@example.com
+- Support Hours: Monday to Saturday, 9:00 AM to 6:00 PM IST
+- For delayed orders (more than 7 business days past expected delivery), customers are eligible for a 10% discount voucher on their next purchase.

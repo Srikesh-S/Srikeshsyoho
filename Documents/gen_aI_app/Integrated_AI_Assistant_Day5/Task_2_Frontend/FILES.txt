@@ -1,0 +1,6 @@
+Task 2 implementation files in the integrated project:
+- frontend/index.html
+- frontend/style.css
+- frontend/app.js
+- app/main.py: POST /documents and CORS allow-list
+Run the app, open http://127.0.0.1:8000, then capture chat, upload and email draft screenshots.
