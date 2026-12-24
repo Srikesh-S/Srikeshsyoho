@@ -1,0 +1,12 @@
+{"ticket":"I was charged twice for my monthly subscription.","category":"Billing"}
+{"ticket":"Please send me the invoice for last month's payment.","category":"Billing"}
+{"ticket":"I want to cancel auto-renewal and ask about a refund.","category":"Billing"}
+{"ticket":"My credit card payment failed during checkout.","category":"Billing"}
+{"ticket":"The application crashes when I upload a report.","category":"Technical"}
+{"ticket":"The dashboard is showing a 500 error.","category":"Technical"}
+{"ticket":"The API integration times out on every request.","category":"Technical"}
+{"ticket":"The search feature stopped returning results after the update.","category":"Technical"}
+{"ticket":"I forgot my password and cannot sign in.","category":"Account"}
+{"ticket":"Please update the email address on my user profile.","category":"Account"}
+{"ticket":"My account has the wrong permission level.","category":"Account"}
+{"ticket":"I need help changing the name on my account.","category":"Account"}
